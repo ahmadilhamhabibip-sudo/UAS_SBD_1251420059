@@ -96,4 +96,3 @@ CONNECT BY PRIOR e.employee_id = e.manager_id;
 
 ## 3. Dokumentasi Penggunaan Tools & Bantuan AI
 - **Oracle APEX (SQL Workshop):** Digunakan untuk menjalankan *script* pembentukan skema (`SQL Scripts`) serta mengeksekusi dan memvalidasi kelima *query* (`SQL Commands`).
-- **Asisten AI (Gemini):** Digunakan sebagai alat bantu konsultasi teknis untuk memverifikasi pemilahan objek skema HR dari file gabungan, mengonfirmasi sintaks *hierarchical query* Oracle (`START WITH ... CONNECT BY PRIOR`), serta menyusun dokumentasi laporan.
